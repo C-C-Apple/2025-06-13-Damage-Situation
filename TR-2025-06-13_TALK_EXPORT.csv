@@ -1,0 +1,59 @@
+section,key,value
+meta,case_id,KABUKI-INV
+meta,talkroom_id,TR-2025-06-13
+summary,events_rows,0
+summary,gaps_rows,1
+summary,tamper_pairs,0
+hash,full_dump_sha256,6bf4b514ad4c6f461ce9a2e6c3bbec7099a5c294481422ee304f4fa1d88dc19b
+hash,master_index_csv_sha256,f0f03d29cfc6fc78a3e827a2eb4a8d43abcfbcda9732cda54e77ffc37708346c
+hash,master_index_json_sha256,376afecf2e67f776027986bd46c42984e74ad8c468c48ffd74bbad30726a5069
+artifact,item_1,2025-06-13_integrated_v13/DIFF_events_added.csv | 1 bytes | 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+artifact,item_2,2025-06-13_integrated_v13/DIFF_events_removed.csv | 1 bytes | 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+artifact,item_3,2025-06-13_integrated_v13/DIFF_keywords.csv | 23 bytes | e7f5f41ebc620360be16c2a7fa3320317f9330ab7e23524ee82f187a2f6fb02d
+artifact,item_4,2025-06-13_integrated_v13/DOMAINS.csv | 1 bytes | 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+artifact,item_5,2025-06-13_integrated_v13/EVENTS.csv | 197 bytes | c1d0ef56cc7dcac10b5ac50ea6873d2b62ae69ed1755a736f896e9651f344b06
+artifact,item_6,2025-06-13_integrated_v13/FINAL_TR-2025-06-13_v1.3.zip | 11783 bytes | a43d7d90f3f16b9f812b8dba187e6b4788b04158eb49c614bc0a4565d78f9ae7
+artifact,item_7,2025-06-13_integrated_v13/GAPS.csv | 57 bytes | c522e96620d7013ce8c39e077024f8ebcb9c536ead5ed1d00ac94c5638acef83
+artifact,item_8,2025-06-13_integrated_v13/IDMAP.csv | 18 bytes | bdb31e8f51d9c53acb3f9ff9f89ddfd240aabcd5c43616a09ec84d8551299d04
+artifact,item_9,2025-06-13_integrated_v13/PIVOT.csv | 32 bytes | 113dc9f301442e58bbef940e43c7082fbce6262c2eb3747d802af47c8fc83240
+artifact,item_10,2025-06-13_integrated_v13/SUMMARY_TR-2025-06-13.pdf | 15840 bytes | 3713513dad5c5a3fbec4de3e907f571b2fb7437db8303daf392aa5e1cd711fb4
+artifact,item_11,2025-06-13_integrated_v13/conflict_suspect.csv | 36 bytes | 210c20ebcb382f72e625036ac1b195607b97dc911d15f06281910caa901e87cf
+artifact,item_12,2025-06-13_integrated_v13/dedup_duplicates.csv | 90 bytes | cc12e39b76c1948278b0d99b48611d1d1f4b298e71a93c76a62102fcf17f7e4d
+artifact,item_13,2025-06-13_integrated_v13/dedup_kept_files.csv | 814 bytes | e857f9e9972ecdcb7fd79148bad106ea1abe2d530d4d6f604e0ef410e177420c
+artifact,item_14,2025-06-13_integrated_v13/inventory_two_stage_sha256.csv | 814 bytes | e857f9e9972ecdcb7fd79148bad106ea1abe2d530d4d6f604e0ef410e177420c
+artifact,item_15,2025-06-13_integrated_v13/sha256_chain_generated.txt | 77 bytes | 23a9ee728c39b149de3e89e73cd0dd88157bf49ab4d058eebd6326524b04d894
+artifact,item_16,2025-06-13_integrated_v13/tamper_join_sec.csv | 67 bytes | 754d596e7f438bde244f089125f394262eff707730dba09651c4bc1c15bab070
+artifact,item_17,2025-06-13_integrated_v13/unzipped/part1/part1.txt | 64150208 bytes | 09cbafbd251a47cadab496303be1ed23496ac30de79e222d5b6101f5b025493d
+artifact,item_18,2025-06-13_integrated_v13/unzipped/part2/part2.txt | 103424487 bytes | 7ead6e408c7c3f9569221bee53d9a5902dd9977155b62c76c194b638c1d342ea
+artifact,item_19,2025-06-13_integrated_v13/unzipped/part3/part3.txt | 52811406 bytes | 8bdef3268b594cc5c8a6ee80bd0ed36a0ef4d2c7b520b56d57d64242b6b21e44
+artifact,item_20,2025-06-13_reanalysis_outputs/BLE_FINDMY_EVENTS_2025-06-13.csv | 56 bytes | ec99a71c3782bbd063f65f6495c15dc7b25641e6e9e0043728e2c732d3363539
+artifact,item_21,2025-06-13_reanalysis_outputs/CORRELATION_2025-06-13_pairs_5m.csv | 50 bytes | 93172bce635d37d9bf108709371eaca36afd6065cb546d72a3b2376b1996615b
+artifact,item_22,2025-06-13_reanalysis_outputs/CORRELATION_2025-06-13_pairs_60s.csv | 50 bytes | 93172bce635d37d9bf108709371eaca36afd6065cb546d72a3b2376b1996615b
+artifact,item_23,2025-06-13_reanalysis_outputs/DOMAINS_2025-06-13.csv | 41 bytes | 74ea0abdc9c11bf09c7d7913ac799e385fd656963708f15a311e2c99973f2314
+artifact,item_24,2025-06-13_reanalysis_outputs/EVENTS_2025-06-13.csv | 1332 bytes | ddcd3110e1f1b8783a000986cc6ec33907cb429bf92f8adc2282e72c846d6c40
+artifact,item_25,2025-06-13_reanalysis_outputs/FINAL_EXPORT_2025-06-13_auto.zip | 5608 bytes | fab1056deece5c38d951920f1164ceaa167c853b40321ee8409dcf2744c31e01
+artifact,item_26,2025-06-13_reanalysis_outputs/FINAL_EXPORT_2025-06-13_full.zip | 4471 bytes | 391710a72eb3b7e25f68294d7aea9d0f4532cf66271982bb530154843f16c6cf
+artifact,item_27,2025-06-13_reanalysis_outputs/IDMAP_2025-06-13_categories.csv | 20 bytes | f8c4a948f74267015680e524c59cacdcf24c6063d40594fc4047109491c3746a
+artifact,item_28,2025-06-13_reanalysis_outputs/PIVOT_category_counts_2025-06-13.csv | 15 bytes | 2e6d42fed04aa5c229862a404d74af53fe1acfc604fe882d3f56bcd4ef267b09
+artifact,item_29,2025-06-13_reanalysis_outputs/PIVOT_hit_counts_2025-06-13.csv | 10 bytes | f1ef37e173920766f28ede41d62e34c97e6ae0cdd0643b8eede826a3b7a84d72
+artifact,item_30,2025-06-13_reanalysis_outputs/PWR_THERM_BASEBAND_EVENTS_2025-06-13.csv | 56 bytes | ec99a71c3782bbd063f65f6495c15dc7b25641e6e9e0043728e2c732d3363539
+artifact,item_31,2025-06-13_reanalysis_outputs/SIRI_TRIALD_MISC_EVENTS_2025-06-13.csv | 56 bytes | ec99a71c3782bbd063f65f6495c15dc7b25641e6e9e0043728e2c732d3363539
+artifact,item_32,2025-06-13_reanalysis_outputs/filenames_sizes_sha256.csv | 5950 bytes | 3a6e47151fef575d5497691ef871f1f450aa28ddfdd7191e743f2579648b6908
+artifact,item_33,2025-06-13_reanalysis_outputs/sha256_chain_generated.txt | 77 bytes | c98da5779d017695f34561079b204342d67bd43326fa4f02c6e4c14e9a6886d4
+artifact,item_34,2025-06-13_reanalysis_outputs/unzipped_all/2025-06-13-Analytics-Logs-2.docx | 30086 bytes | 5d20b9c17a8c21d18c5bddac9fc2a95167c4fd6a7a1f711f8ced61c96b2f919c
+artifact,item_35,2025-06-13_reanalysis_outputs/unzipped_all/2025-06-13-Analytics-Logs-3.docx | 28147 bytes | 115a64f2960b289088205a5ab4892eee681ea8de39718e97427b69cc306e8c25
+artifact,item_36,2025-06-13_reanalysis_outputs/unzipped_all/2025-06-13-Analytics-Logs.docx | 21706 bytes | 5dc91c106a19343b32b482c8734a6801883f7b658ad29348d1b2b933a20e7e50
+artifact,item_37,2025-06-13_reanalysis_outputs/unzipped_all/2025-06-13-Analytics-Logs.pdf | 1296536 bytes | 65616ae7c8da6c6821add03a9395c801a48b674d0c53577fe1489e4ed06b77dc
+artifact,item_38,2025-06-13_reanalysis_outputs/unzipped_all/Analytics-2025-06-13-131630.ips.ca.synced | 52948 bytes | ea1a8b6b237facefeaaa3a6fa31f10511c049d586da5c04d8c1f22107ce2f2a4
+artifact,item_39,2025-06-13_reanalysis_outputs/unzipped_all/AudioClientLifeBOX.zip | 228 bytes | 34c00e1afe0ac2bdb00850839d5fa44524b2a2cd687449da03d274a0e0009651
+artifact,item_40,2025-06-13_reanalysis_outputs/unzipped_all/DocumentClientLifeBOX.zip | 234 bytes | ce85a142b672f65b604dc31292b1ac0c603e1b49c4f25f215d3b812840e1a66f
+artifact,item_41,2025-06-13_reanalysis_outputs/unzipped_all/Media.zip | 174 bytes | a0235c8af34952e61cb3273870a0b1700b95cc99d0b5857a2e22b8dfcfbb8a6f
+artifact,item_42,2025-06-13_reanalysis_outputs/unzipped_all/My-Viettel-App-MDM.pdf | 3367647 bytes | 264965613992cb94224aec9aca283841f1bddd26ec5f1a2083397e8c9c3edddf
+artifact,item_43,2025-06-13_reanalysis_outputs/unzipped_all/OTAUpdate-2025-06-06-13-41-05.ips | 12937 bytes | 31992f3849b91b0c3d3f3866e493debf5d0410009405e56a065bc606d7d6e617
+artifact,item_44,2025-06-13_reanalysis_outputs/unzipped_all/OTAUpdate-2025-06-13-13-16-33.ips | 13402 bytes | 51f165476691aef1c808e20ce21c756e242f8c03997d94d1dc8dfc1b8bffcd1e
+artifact,item_45,2025-06-13_reanalysis_outputs/unzipped_all/OTAUpdate-2025-06-13-13-42-13.ips | 23736 bytes | 1caab75b0e1e81752759ec4749df393886c1678e56e77e28f474d6aa81b23ba4
+artifact,item_46,2025-06-13_reanalysis_outputs/unzipped_all/SiriSearchFeedback-2025-06-13-131858.ips | 344 bytes | 0616a31b634e4331db046fccc9a38952fe7a43156e16e7e95babc2b32fc2f593
+artifact,item_47,2025-06-13_reanalysis_outputs/unzipped_all/____________.csv | 445 bytes | c388bc0e6339c82046778fd21dc0f9d43578249724d629094dab3e76270ef1df
+artifact,item_48,2025-06-13_reanalysis_outputs/unzipped_all/bug_type_120-2025-0613-111703.docx | 15606 bytes | 565e91f34b7ac57e30ded96711324d6d6d6776f74bb2b5065234e8f47896594c
+artifact,item_49,2025-06-13_reanalysis_outputs/unzipped_all/bug_type_120_2025-06-13.docx | 12750 bytes | bbac76d1911ac08244f48942af74d45d99919ac0f97fe3ce27332ce591cf7c94
+artifact,item_50,2025-06-13_reanalysis_outputs/unzipped_all/bug_type_211-2025-0613-070000.docx | 28397 bytes | 9a2a1d5d374dbf635431d193900567453ca020c7103a8bbbefad71f2d238cd51

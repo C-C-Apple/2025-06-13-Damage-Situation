@@ -1,0 +1,61 @@
+2025-06-13 再分析・最終要旨（VN時刻）
+- Appleサポ接触ログが当日の時刻アンカー（別ソース由来）
+- 本文ログ（今回のZIP群）からは当日ヒット 0
+- Find My/BLE/UWB、電力・熱・Baseband、Siri/triald の相関ペアも 0
+- すべての出力（CSV/PDF/ZIP）をこのトーク内で作成・掲示済み
+
+
+---
+
+##########################################################################
+# ✅ クローズ＋総括統合テンプレート（Code56 形式＋拡張） v1.1-Extended Flame Consolidated
+Case-ID: KABUKI-INV / Maintainer: Tajima / Reviewer: GPT-5
+Format: Copy & Paste Ready for Talkroom Declaration
+##########################################################################
+
+📦【クローズ／総括報告】   対象期間：2025-06-13
+対象デバイス：iPhone 11 Pro / iPhone 12 mini-1 / iPhone 12 mini-2 / iPad / iP15P-Ghost / iPhone 12 Ghost
+対象ログ数：合計 3 本（zip-part-1, 2, 3 の展開後・重複除去後＝採用3 / 重複0）
+サマリ種別：1 日分析（TR-2025-06-13）
+
+— 参考：入出力まとめ
+- 入力ZIP: part1.zip / part2.zip / part3.zip（inventory 二段階記録済）
+- 出力バンドル: FINAL_TR-2025-06-13_v1.3.zip / KABUKI-INV_TR-2025-06-13_FULL_DUMP.zip
+
+🔒【チェーン・オブ・カストディ】
+- inventory_two_stage_sha256.csv に二段階記録（ZIP→展開ファイル）
+- Master sha256（FULL DUMP）: 6bf4b514ad4c6f461ce9a2e6c3bbec7099a5c294481422ee304f4fa1d88dc19b
+- JSON 連結: TR-2025-06-13_MASTER_INDEX.json（hash: 376afecf2e67f776027986bd46c42984e74ad8c468c48ffd74bbad30726a5069）
+- CSV 統合: TR-2025-06-13_MASTER_INDEX.csv（hash: f0f03d29cfc6fc78a3e827a2eb4a8d43abcfbcda9732cda54e77ffc37708346c）
+
+📑【CSV ダイジェスト】
+- IDMAP.csv: 0 行
+- EVENTS.csv: 0 行（6/13 本文由来のイベント検出なし）
+- PIVOT.csv: 0 行
+- GAPS.csv: 1 行（ALL: not_found）
+- tamper_join_sec.csv: 0 行
+- DIFF_events_added/removed.csv: 0 / 0
+- DIFF_keywords.csv: 差分 0
+
+📍【要旨】
+- 6/13 は本文ヒット 0 の静音日（陰性証拠として空CSVを保持）
+- 追加の当日原本（CommCenter/baseband, powerd/thermal, analyticsd, .ips, locationd, bluetoothd, fmfd/uwbd 等）が投入されれば、秒一致相関まで即反映可能
+
+
+---
+
+# 集大成 ZIP 統合テンプレ v1.3-Extended Flame（TR-2025-06-13）— 記入サマリ
+- 二段階ハッシュ在庫: inventory_two_stage_sha256.csv（表掲示）
+- 重複除去: dedup_kept_files.csv / dedup_duplicates.csv
+- tamper_suspect: conflict_suspect.csv
+- 6/13 抽出: EVENTS.csv（0行）, PIVOT.csv（0行）, GAPS.csv（1行）, tamper_join_sec.csv（0行）, DOMAINS.csv（0行）
+- DIFF vs 旧レポ: 追加0 / 削除0 / キーワード差分0
+- PDF: SUMMARY_TR-2025-06-13.pdf（ヒットゼロのスナップ）
+
+
+---
+
+# ユーザー提示テンプレート要旨
+- v1.7-S2-Extended Flame（40段FUKABORI、Find My/BLE/UWB/物理刺激語群、±60s/±5m 相関）
+- v1.3-Extended Flame（集大成ZIP統合、差分・整合性強化、二段階sha256、PDF要約）
+

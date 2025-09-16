@@ -1,0 +1,4 @@
+,talkroom_id,zip_part,zip_name,zip_sha256,file_rel,file_sha256,size_bytes,acquired_at_utc7
+0,TR-2025-06-13,1,part1.zip,bf9515d0fb82f4487c1e50506525dd92a1a0d7b001eee3f4b35cdaa6ddbaf9b4,2025-06-13_integrated_v13/unzipped/part1/part1.txt,09cbafbd251a47cadab496303be1ed23496ac30de79e222d5b6101f5b025493d,64150208,2025-09-16 13:17:23+0700
+1,TR-2025-06-13,2,part2.zip,d7292c7d55f13bd3e5bfe1cc749f962df3a1dd55ead7fa07b18347ea60a743b2,2025-06-13_integrated_v13/unzipped/part2/part2.txt,7ead6e408c7c3f9569221bee53d9a5902dd9977155b62c76c194b638c1d342ea,103424487,2025-09-16 13:17:24+0700
+2,TR-2025-06-13,3,part3.zip,a0a247ae8195edbef52a1f43d714dcfe3c425da82a9be4dbeea310ce09c7ca2b,2025-06-13_integrated_v13/unzipped/part3/part3.txt,8bdef3268b594cc5c8a6ee80bd0ed36a0ef4d2c7b520b56d57d64242b6b21e44,52811406,2025-09-16 13:17:25+0700

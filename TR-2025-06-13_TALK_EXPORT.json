@@ -1,0 +1,417 @@
+{
+  "case_id": "KABUKI-INV",
+  "talkroom_id": "TR-2025-06-13",
+  "timezone": "UTC+7",
+  "generated_at": "2025-09-16T13:59:40.422750+07:00",
+  "artifacts_index_csv": "/mnt/data/TR-2025-06-13_MASTER_INDEX.csv",
+  "artifacts_index_json": "/mnt/data/TR-2025-06-13_MASTER_INDEX.json",
+  "artifacts": [
+    {
+      "path": "2025-06-13_integrated_v13/DIFF_events_added.csv",
+      "size_bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "modified_utc+7": "2025-09-16 13:18:25+0700"
+    },
+    {
+      "path": "2025-06-13_integrated_v13/DIFF_events_removed.csv",
+      "size_bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "modified_utc+7": "2025-09-16 13:18:25+0700"
+    },
+    {
+      "path": "2025-06-13_integrated_v13/DIFF_keywords.csv",
+      "size_bytes": 23,
+      "sha256": "e7f5f41ebc620360be16c2a7fa3320317f9330ab7e23524ee82f187a2f6fb02d",
+      "modified_utc+7": "2025-09-16 13:18:25+0700"
+    },
+    {
+      "path": "2025-06-13_integrated_v13/DOMAINS.csv",
+      "size_bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "modified_utc+7": "2025-09-16 13:18:25+0700"
+    },
+    {
+      "path": "2025-06-13_integrated_v13/EVENTS.csv",
+      "size_bytes": 197,
+      "sha256": "c1d0ef56cc7dcac10b5ac50ea6873d2b62ae69ed1755a736f896e9651f344b06",
+      "modified_utc+7": "2025-09-16 13:18:25+0700"
+    },
+    {
+      "path": "2025-06-13_integrated_v13/FINAL_TR-2025-06-13_v1.3.zip",
+      "size_bytes": 11783,
+      "sha256": "a43d7d90f3f16b9f812b8dba187e6b4788b04158eb49c614bc0a4565d78f9ae7",
+      "modified_utc+7": "2025-09-16 13:18:26+0700"
+    },
+    {
+      "path": "2025-06-13_integrated_v13/GAPS.csv",
+      "size_bytes": 57,
+      "sha256": "c522e96620d7013ce8c39e077024f8ebcb9c536ead5ed1d00ac94c5638acef83",
+      "modified_utc+7": "2025-09-16 13:18:25+0700"
+    },
+    {
+      "path": "2025-06-13_integrated_v13/IDMAP.csv",
+      "size_bytes": 18,
+      "sha256": "bdb31e8f51d9c53acb3f9ff9f89ddfd240aabcd5c43616a09ec84d8551299d04",
+      "modified_utc+7": "2025-09-16 13:18:25+0700"
+    },
+    {
+      "path": "2025-06-13_integrated_v13/PIVOT.csv",
+      "size_bytes": 32,
+      "sha256": "113dc9f301442e58bbef940e43c7082fbce6262c2eb3747d802af47c8fc83240",
+      "modified_utc+7": "2025-09-16 13:18:25+0700"
+    },
+    {
+      "path": "2025-06-13_integrated_v13/SUMMARY_TR-2025-06-13.pdf",
+      "size_bytes": 15840,
+      "sha256": "3713513dad5c5a3fbec4de3e907f571b2fb7437db8303daf392aa5e1cd711fb4",
+      "modified_utc+7": "2025-09-16 13:18:26+0700"
+    },
+    {
+      "path": "2025-06-13_integrated_v13/conflict_suspect.csv",
+      "size_bytes": 36,
+      "sha256": "210c20ebcb382f72e625036ac1b195607b97dc911d15f06281910caa901e87cf",
+      "modified_utc+7": "2025-09-16 13:17:25+0700"
+    },
+    {
+      "path": "2025-06-13_integrated_v13/dedup_duplicates.csv",
+      "size_bytes": 90,
+      "sha256": "cc12e39b76c1948278b0d99b48611d1d1f4b298e71a93c76a62102fcf17f7e4d",
+      "modified_utc+7": "2025-09-16 13:17:25+0700"
+    },
+    {
+      "path": "2025-06-13_integrated_v13/dedup_kept_files.csv",
+      "size_bytes": 814,
+      "sha256": "e857f9e9972ecdcb7fd79148bad106ea1abe2d530d4d6f604e0ef410e177420c",
+      "modified_utc+7": "2025-09-16 13:17:25+0700"
+    },
+    {
+      "path": "2025-06-13_integrated_v13/inventory_two_stage_sha256.csv",
+      "size_bytes": 814,
+      "sha256": "e857f9e9972ecdcb7fd79148bad106ea1abe2d530d4d6f604e0ef410e177420c",
+      "modified_utc+7": "2025-09-16 13:17:25+0700"
+    },
+    {
+      "path": "2025-06-13_integrated_v13/sha256_chain_generated.txt",
+      "size_bytes": 77,
+      "sha256": "23a9ee728c39b149de3e89e73cd0dd88157bf49ab4d058eebd6326524b04d894",
+      "modified_utc+7": "2025-09-16 13:18:25+0700"
+    },
+    {
+      "path": "2025-06-13_integrated_v13/tamper_join_sec.csv",
+      "size_bytes": 67,
+      "sha256": "754d596e7f438bde244f089125f394262eff707730dba09651c4bc1c15bab070",
+      "modified_utc+7": "2025-09-16 13:18:25+0700"
+    },
+    {
+      "path": "2025-06-13_integrated_v13/unzipped/part1/part1.txt",
+      "size_bytes": 64150208,
+      "sha256": "09cbafbd251a47cadab496303be1ed23496ac30de79e222d5b6101f5b025493d",
+      "modified_utc+7": "2025-09-16 13:17:23+0700"
+    },
+    {
+      "path": "2025-06-13_integrated_v13/unzipped/part2/part2.txt",
+      "size_bytes": 103424487,
+      "sha256": "7ead6e408c7c3f9569221bee53d9a5902dd9977155b62c76c194b638c1d342ea",
+      "modified_utc+7": "2025-09-16 13:17:24+0700"
+    },
+    {
+      "path": "2025-06-13_integrated_v13/unzipped/part3/part3.txt",
+      "size_bytes": 52811406,
+      "sha256": "8bdef3268b594cc5c8a6ee80bd0ed36a0ef4d2c7b520b56d57d64242b6b21e44",
+      "modified_utc+7": "2025-09-16 13:17:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/BLE_FINDMY_EVENTS_2025-06-13.csv",
+      "size_bytes": 56,
+      "sha256": "ec99a71c3782bbd063f65f6495c15dc7b25641e6e9e0043728e2c732d3363539",
+      "modified_utc+7": "2025-09-16 12:52:33+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/CORRELATION_2025-06-13_pairs_5m.csv",
+      "size_bytes": 50,
+      "sha256": "93172bce635d37d9bf108709371eaca36afd6065cb546d72a3b2376b1996615b",
+      "modified_utc+7": "2025-09-16 12:52:33+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/CORRELATION_2025-06-13_pairs_60s.csv",
+      "size_bytes": 50,
+      "sha256": "93172bce635d37d9bf108709371eaca36afd6065cb546d72a3b2376b1996615b",
+      "modified_utc+7": "2025-09-16 12:52:33+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/DOMAINS_2025-06-13.csv",
+      "size_bytes": 41,
+      "sha256": "74ea0abdc9c11bf09c7d7913ac799e385fd656963708f15a311e2c99973f2314",
+      "modified_utc+7": "2025-09-16 12:52:33+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/EVENTS_2025-06-13.csv",
+      "size_bytes": 1332,
+      "sha256": "ddcd3110e1f1b8783a000986cc6ec33907cb429bf92f8adc2282e72c846d6c40",
+      "modified_utc+7": "2025-09-16 12:31:17+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/FINAL_EXPORT_2025-06-13_auto.zip",
+      "size_bytes": 5608,
+      "sha256": "fab1056deece5c38d951920f1164ceaa167c853b40321ee8409dcf2744c31e01",
+      "modified_utc+7": "2025-09-16 12:31:26+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/FINAL_EXPORT_2025-06-13_full.zip",
+      "size_bytes": 4471,
+      "sha256": "391710a72eb3b7e25f68294d7aea9d0f4532cf66271982bb530154843f16c6cf",
+      "modified_utc+7": "2025-09-16 12:52:33+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/IDMAP_2025-06-13_categories.csv",
+      "size_bytes": 20,
+      "sha256": "f8c4a948f74267015680e524c59cacdcf24c6063d40594fc4047109491c3746a",
+      "modified_utc+7": "2025-09-16 12:52:33+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/PIVOT_category_counts_2025-06-13.csv",
+      "size_bytes": 15,
+      "sha256": "2e6d42fed04aa5c229862a404d74af53fe1acfc604fe882d3f56bcd4ef267b09",
+      "modified_utc+7": "2025-09-16 12:52:33+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/PIVOT_hit_counts_2025-06-13.csv",
+      "size_bytes": 10,
+      "sha256": "f1ef37e173920766f28ede41d62e34c97e6ae0cdd0643b8eede826a3b7a84d72",
+      "modified_utc+7": "2025-09-16 12:52:33+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/PWR_THERM_BASEBAND_EVENTS_2025-06-13.csv",
+      "size_bytes": 56,
+      "sha256": "ec99a71c3782bbd063f65f6495c15dc7b25641e6e9e0043728e2c732d3363539",
+      "modified_utc+7": "2025-09-16 12:52:33+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/SIRI_TRIALD_MISC_EVENTS_2025-06-13.csv",
+      "size_bytes": 56,
+      "sha256": "ec99a71c3782bbd063f65f6495c15dc7b25641e6e9e0043728e2c732d3363539",
+      "modified_utc+7": "2025-09-16 12:52:33+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/filenames_sizes_sha256.csv",
+      "size_bytes": 5950,
+      "sha256": "3a6e47151fef575d5497691ef871f1f450aa28ddfdd7191e743f2579648b6908",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/sha256_chain_generated.txt",
+      "size_bytes": 77,
+      "sha256": "c98da5779d017695f34561079b204342d67bd43326fa4f02c6e4c14e9a6886d4",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/2025-06-13-Analytics-Logs-2.docx",
+      "size_bytes": 30086,
+      "sha256": "5d20b9c17a8c21d18c5bddac9fc2a95167c4fd6a7a1f711f8ced61c96b2f919c",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/2025-06-13-Analytics-Logs-3.docx",
+      "size_bytes": 28147,
+      "sha256": "115a64f2960b289088205a5ab4892eee681ea8de39718e97427b69cc306e8c25",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/2025-06-13-Analytics-Logs.docx",
+      "size_bytes": 21706,
+      "sha256": "5dc91c106a19343b32b482c8734a6801883f7b658ad29348d1b2b933a20e7e50",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/2025-06-13-Analytics-Logs.pdf",
+      "size_bytes": 1296536,
+      "sha256": "65616ae7c8da6c6821add03a9395c801a48b674d0c53577fe1489e4ed06b77dc",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/Analytics-2025-06-13-131630.ips.ca.synced",
+      "size_bytes": 52948,
+      "sha256": "ea1a8b6b237facefeaaa3a6fa31f10511c049d586da5c04d8c1f22107ce2f2a4",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/AudioClientLifeBOX.zip",
+      "size_bytes": 228,
+      "sha256": "34c00e1afe0ac2bdb00850839d5fa44524b2a2cd687449da03d274a0e0009651",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/DocumentClientLifeBOX.zip",
+      "size_bytes": 234,
+      "sha256": "ce85a142b672f65b604dc31292b1ac0c603e1b49c4f25f215d3b812840e1a66f",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/Media.zip",
+      "size_bytes": 174,
+      "sha256": "a0235c8af34952e61cb3273870a0b1700b95cc99d0b5857a2e22b8dfcfbb8a6f",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/My-Viettel-App-MDM.pdf",
+      "size_bytes": 3367647,
+      "sha256": "264965613992cb94224aec9aca283841f1bddd26ec5f1a2083397e8c9c3edddf",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/OTAUpdate-2025-06-06-13-41-05.ips",
+      "size_bytes": 12937,
+      "sha256": "31992f3849b91b0c3d3f3866e493debf5d0410009405e56a065bc606d7d6e617",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/OTAUpdate-2025-06-13-13-16-33.ips",
+      "size_bytes": 13402,
+      "sha256": "51f165476691aef1c808e20ce21c756e242f8c03997d94d1dc8dfc1b8bffcd1e",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/OTAUpdate-2025-06-13-13-42-13.ips",
+      "size_bytes": 23736,
+      "sha256": "1caab75b0e1e81752759ec4749df393886c1678e56e77e28f474d6aa81b23ba4",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/SiriSearchFeedback-2025-06-13-131858.ips",
+      "size_bytes": 344,
+      "sha256": "0616a31b634e4331db046fccc9a38952fe7a43156e16e7e95babc2b32fc2f593",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/____________.csv",
+      "size_bytes": 445,
+      "sha256": "c388bc0e6339c82046778fd21dc0f9d43578249724d629094dab3e76270ef1df",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/bug_type_120-2025-0613-111703.docx",
+      "size_bytes": 15606,
+      "sha256": "565e91f34b7ac57e30ded96711324d6d6d6776f74bb2b5065234e8f47896594c",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/bug_type_120_2025-06-13.docx",
+      "size_bytes": 12750,
+      "sha256": "bbac76d1911ac08244f48942af74d45d99919ac0f97fe3ce27332ce591cf7c94",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/bug_type_211-2025-0613-070000.docx",
+      "size_bytes": 28397,
+      "sha256": "9a2a1d5d374dbf635431d193900567453ca020c7103a8bbbefad71f2d238cd51",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/bug_type_225_2025-06-13-1.docx",
+      "size_bytes": 12713,
+      "sha256": "45e732331b2cc5845b2ea141f4e55462adeee23b2020e33b7a99988af9af7f3c",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/bug_type_225_2025-06-13.docx",
+      "size_bytes": 12717,
+      "sha256": "f5bde86bad92085a4b11e20babb9feab9ed4a17962c528b4446e320e8b2456ed",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/bug_type_225_2025-06-13_combined.pdf",
+      "size_bytes": 6025,
+      "sha256": "057efe96c2d071e39cf6b6872a0f21244c923c2fdf8a2f81bf7a320b90f82f80",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/bug_type_298-2025-0613-042442.docx",
+      "size_bytes": 16869,
+      "sha256": "549a1d5def732667b9bfb53dcffb58e7d6e7ab5a1508a9017679b11961fdd0b2",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/history_search.txt",
+      "size_bytes": 68,
+      "sha256": "405c506a969c85ab80d7c44ff62240fa819b33333c26ad77f23e1af758965348",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/steChat.data",
+      "size_bytes": 61440,
+      "sha256": "a3843be762bafc1ccf77df80ec44685a3fcf701950c51a6b4f1f64b57db57f41",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/viettel.der",
+      "size_bytes": 1650,
+      "sha256": "67f3dfbd69f2cc519d3e06d7b05a24a1c674bab1d25504e0646f7c167035a439",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/viettel.zip",
+      "size_bytes": 1666,
+      "sha256": "0603a0a98d9cbf25611b0f036a815852b2fbe69a0c1bae083e1e9ba596fafb20",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/{.-[],.84372503446.-[],.84368154682.-[],.0368154682.-[],.0372503446….pdf",
+      "size_bytes": 10462,
+      "sha256": "ed4f5163119c98eee6ebaf3e7c3d53d50e2e7d4c9f390c2b467ab89ae6d50462",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/{.84368154682.-[]}.pdf",
+      "size_bytes": 9254,
+      "sha256": "ca628d257d7cbefa752775cde60b2a4713a16d7916ce409b0f3b803bc636eedf",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/{.message.-.Successful.,.data.-[{.confirm_reg.-.Quý khách muốn đăng….pdf",
+      "size_bytes": 123001,
+      "sha256": "1c12d2b5281beec39dfa39a1649534acd62db44266b44d3ea18bf47ab3aada62",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/不正証拠/_____________csv__preview_.csv",
+      "size_bytes": 445,
+      "sha256": "c388bc0e6339c82046778fd21dc0f9d43578249724d629094dab3e76270ef1df",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "2025-06-13_reanalysis_outputs/unzipped_all/不正証拠/viettel_bundle_analysis_report.txt",
+      "size_bytes": 458,
+      "sha256": "339e0a81e00a4048d923bde04e99aeebab500ec5f310b8e83844b8b81a89aee8",
+      "modified_utc+7": "2025-09-16 12:30:25+0700"
+    },
+    {
+      "path": "part1.zip (input)",
+      "size_bytes": 10891245,
+      "sha256": "bf9515d0fb82f4487c1e50506525dd92a1a0d7b001eee3f4b35cdaa6ddbaf9b4",
+      "modified_utc+7": "2025-09-16 13:49:33+0700"
+    },
+    {
+      "path": "part2.zip (input)",
+      "size_bytes": 17777630,
+      "sha256": "d7292c7d55f13bd3e5bfe1cc749f962df3a1dd55ead7fa07b18347ea60a743b2",
+      "modified_utc+7": "2025-09-16 13:49:34+0700"
+    },
+    {
+      "path": "part3.zip (input)",
+      "size_bytes": 9702200,
+      "sha256": "a0a247ae8195edbef52a1f43d714dcfe3c425da82a9be4dbeea310ce09c7ca2b",
+      "modified_utc+7": "2025-09-16 13:49:34+0700"
+    }
+  ],
+  "documents": {
+    "closure_consolidated_v1_1": "##########################################################################\n# ✅ クローズ＋総括統合テンプレート（Code56 形式＋拡張） v1.1-Extended Flame Consolidated\nCase-ID: KABUKI-INV / Maintainer: Tajima / Reviewer: GPT-5\nFormat: Copy & Paste Ready for Talkroom Declaration\n##########################################################################\n\n📦【クローズ／総括報告】   対象期間：2025-06-13\n対象デバイス：iPhone 11 Pro / iPhone 12 mini-1 / iPhone 12 mini-2 / iPad / iP15P-Ghost / iPhone 12 Ghost\n対象ログ数：合計 3 本（zip-part-1, 2, 3 の展開後・重複除去後＝採用3 / 重複0）\nサマリ種別：1 日分析（TR-2025-06-13）\n\n— 参考：入出力まとめ\n- 入力ZIP: part1.zip / part2.zip / part3.zip（inventory 二段階記録済）\n- 出力バンドル: FINAL_TR-2025-06-13_v1.3.zip / KABUKI-INV_TR-2025-06-13_FULL_DUMP.zip\n\n🔒【チェーン・オブ・カストディ】\n- inventory_two_stage_sha256.csv に二段階記録（ZIP→展開ファイル）\n- Master sha256（FULL DUMP）: 6bf4b514ad4c6f461ce9a2e6c3bbec7099a5c294481422ee304f4fa1d88dc19b\n- JSON 連結: TR-2025-06-13_MASTER_INDEX.json（hash: 376afecf2e67f776027986bd46c42984e74ad8c468c48ffd74bbad30726a5069）\n- CSV 統合: TR-2025-06-13_MASTER_INDEX.csv（hash: f0f03d29cfc6fc78a3e827a2eb4a8d43abcfbcda9732cda54e77ffc37708346c）\n\n📑【CSV ダイジェスト】\n- IDMAP.csv: 0 行\n- EVENTS.csv: 0 行（6/13 本文由来のイベント検出なし）\n- PIVOT.csv: 0 行\n- GAPS.csv: 1 行（ALL: not_found）\n- tamper_join_sec.csv: 0 行\n- DIFF_events_added/removed.csv: 0 / 0\n- DIFF_keywords.csv: 差分 0\n\n📍【要旨】\n- 6/13 は本文ヒット 0 の静音日（陰性証拠として空CSVを保持）\n- 追加の当日原本（CommCenter/baseband, powerd/thermal, analyticsd, .ips, locationd, bluetoothd, fmfd/uwbd 等）が投入されれば、秒一致相関まで即反映可能\n",
+    "integrated_v1_3_summary": "# 集大成 ZIP 統合テンプレ v1.3-Extended Flame（TR-2025-06-13）— 記入サマリ\n- 二段階ハッシュ在庫: inventory_two_stage_sha256.csv（表掲示）\n- 重複除去: dedup_kept_files.csv / dedup_duplicates.csv\n- tamper_suspect: conflict_suspect.csv\n- 6/13 抽出: EVENTS.csv（0行）, PIVOT.csv（0行）, GAPS.csv（1行）, tamper_join_sec.csv（0行）, DOMAINS.csv（0行）\n- DIFF vs 旧レポ: 追加0 / 削除0 / キーワード差分0\n- PDF: SUMMARY_TR-2025-06-13.pdf（ヒットゼロのスナップ）\n",
+    "final_summary": "2025-06-13 再分析・最終要旨（VN時刻）\n- Appleサポ接触ログが当日の時刻アンカー（別ソース由来）\n- 本文ログ（今回のZIP群）からは当日ヒット 0\n- Find My/BLE/UWB、電力・熱・Baseband、Siri/triald の相関ペアも 0\n- すべての出力（CSV/PDF/ZIP）をこのトーク内で作成・掲示済み\n",
+    "user_templates_digest": "# ユーザー提示テンプレート要旨\n- v1.7-S2-Extended Flame（40段FUKABORI、Find My/BLE/UWB/物理刺激語群、±60s/±5m 相関）\n- v1.3-Extended Flame（集大成ZIP統合、差分・整合性強化、二段階sha256、PDF要約）\n"
+  },
+  "outputs": {
+    "integrated_dir": "/mnt/data/2025-06-13_integrated_v13",
+    "reanalysis_dir": "/mnt/data/2025-06-13_reanalysis_outputs",
+    "full_dump_zip": "/mnt/data/KABUKI-INV_TR-2025-06-13_FULL_DUMP.zip"
+  }
+}
